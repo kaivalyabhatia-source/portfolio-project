@@ -18,3 +18,14 @@
 
 - Issue: Initial confusion during setup
   Solution: Followed step-by-step instructions and completed setup
+  ## Additional Improvements
+- Explored Cursor IDE features beyond installation
+- Understood Git workflow including commit and push
+- Focused on writing clear and structured documentation
+
+## Time Taken
+Completed this task in approximately 2–3 hours
+
+## Future Improvements
+- Build a small project using Cursor
+- Explore advanced AI-assisted development workflows

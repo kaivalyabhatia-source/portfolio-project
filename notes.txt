@@ -1,0 +1,8 @@
+Learnings:
+- Cursor simplifies development with AI support
+- Git is essential for version control
+- Clear documentation improves readability
+
+Next Steps:
+- Build a small project using Cursor
+- Practice Git workflows regularly
